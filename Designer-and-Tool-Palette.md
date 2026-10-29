@@ -25,7 +25,7 @@ The Window and its required root content cannot be deleted.
 
 ## Tool Palette
 
-When a `.xaml` file is in Design, the Tool Palette shows 69 WinUI controls in nine RADWinUI categories. They are named like VCL components (`TWinUIButton`), while the XAML keeps the WinUI name (`<Button/>`).
+When a `.xaml` file is in Design, the Tool Palette shows 69 WinUI controls in nine RADWinUI categories, plus RADWinUI's own controls in a tenth, Overlay. They are named like VCL components (`TWinUIButton`), while the XAML keeps the WinUI name (`<Button/>`).
 
 <p align="center">
   <img src="images/tool-palette-light.png" alt="RADWinUI controls in the Tool Palette, light theme" width="230" />
@@ -44,6 +44,7 @@ When a `.xaml` file is in Design, the Tool Palette shows 69 WinUI controls in ni
 | RADWinUI Text and Media | RichTextBlock, PersonPicture, FontIcon, SymbolIcon, MediaPlayerElement, WebView2, AnimatedVisualPlayer |
 | RADWinUI Status | ProgressRing, InfoBar, InfoBadge |
 | RADWinUI Shapes | Rectangle, Ellipse, Line, Polygon, Polyline, Path |
+| RADWinUI Overlay | NotchPanel, GlowTile, HotKey, MediaSession |
 
 Where a control lands:
 
@@ -54,6 +55,8 @@ Where a control lands:
 New windows from the wizard have a Grid root. Inserted controls get unique names such as `Button1` and `ColorPicker1`.
 
 Every WinUI control works in XAML, not only the 69 in the palette. Type any other control in the Code view.
+
+The Overlay controls are written in Delphi and live in the `rw:` XAML namespace (`<rw:NotchPanel/>`). Dropping one adds `xmlns:rw="using:RADWinUI.Controls"` to the window. They are made for overlay windows such as a notch or a widget, see [Controls written in Delphi](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/CUSTOM-CONTROLS.md).
 
 ## Object Inspector
 
@@ -101,6 +104,6 @@ Lists can show sample rows with `d:ListView.Items`, `d:GridView.Items`, `d:ListB
 
 ## What the designer does not edit
 
-Templates, styles, animations and custom controls are not edited visually. Write them in the Code view: the designer keeps them as they are.
+Templates, styles and animations are not edited visually. Write them in the Code view: the designer keeps them as they are.
 
 More detail: [Object Inspector integration](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/OBJECT-INSPECTOR.md) and [XAML reference](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/XAML.md#preview-and-designer).

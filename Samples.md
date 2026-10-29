@@ -32,6 +32,10 @@ An app publishing studio in frosted glass over drifting ribbons: eight animated 
 
 A bento-style savings dashboard that follows the Windows theme and accent colour, with a weekly chart, a countdown dial, a calendar and a goals checklist, all bound to a Delphi view model. Start it with `-light` or `-dark` to pick a theme. [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/samples-Haven.md)
 
+### Notch
+
+A desk companion that hangs from the top of the screen: a black pill with the time that opens into a panel with a build monitor, the music playing on the PC and a focus timer, with glowing tiles. Rest the pointer on it or press Ctrl+Alt+N. A Transparency switch lets the desktop show through the notch. It is an overlay window made from the Overlay controls. [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/samples-Notch.md)
+
 ## Small samples
 
 Each one shows one topic:

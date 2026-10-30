@@ -32,10 +32,6 @@ An app publishing studio in frosted glass over drifting ribbons: eight animated 
 
 A bento-style savings dashboard that follows the Windows theme and accent colour, with a weekly chart, a countdown dial, a calendar and a goals checklist, all bound to a Delphi view model. Start it with `-light` or `-dark` to pick a theme. [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/samples-Haven.md)
 
-### Notch
-
-A desk companion that hangs from the top of the screen: a black pill with the time that opens into a panel with a build monitor, the music playing on the PC and a focus timer, with glowing tiles. Rest the pointer on it or press Ctrl+Alt+N. A Transparency switch lets the desktop show through the notch. It is an overlay window made from the Overlay controls. [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/samples-Notch.md)
-
 ## Small samples
 
 Each one shows one topic:
@@ -47,6 +43,16 @@ Each one shows one topic:
 | ListDemo | a ListView whose items are added from code |
 | Contacts | a `TWinUIBindableList<T>` with an item template, and design-time sample rows that differ from the real data |
 | Profile | a view model with two-way binding and converters |
+
+## Made with RADWinUI
+
+Apps that people build with RADWinUI live in the [community folder](https://github.com/AliDehbansiahkarbon/RADWinUI/tree/master/community) of the repository, as source with screenshots. Build them with `community\Community.groupproj`. Made something yourself? The [rules for sharing an app](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/community/README.md) explain how to send it in.
+
+### Notch
+
+![Notch opened at the top of the screen](https://github.com/AliDehbansiahkarbon/RADWinUI/raw/master/community/Notch/screenshots/panel.png)
+
+By Ali Dehbansiahkarbon. A desk companion that hangs from an edge of the screen as a black pill with the time. Rest the pointer on it or press Ctrl+Alt+N, and it opens into a panel of widgets you pick and arrange: your apps, live Claude Code and Codex activity with usage limits, remote desktops, the calendar, links, notes, the music playing on the PC and a focus timer. It can be see-through and turns upright on the left and right edges. [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/community/Notch/README.md)
 
 ## Copying a sample out of the repository
 

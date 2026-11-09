@@ -28,6 +28,8 @@ The rules:
 - `<Window>` takes `Title`, `Width`, `Height`, `MinWidth`, `MinHeight`, `Backdrop` (None, Mica, MicaAlt, Acrylic), `ExtendsContentIntoTitleBar`, `WindowStartupLocation` (Manual, CenterScreen) and `DataContextType`.
 - Every `x:Name` is unique, is not a Pascal keyword, and does not hide a window member such as `Title`, `Content` or `Show`.
 
+Pages (`<Page>`) and user controls (`<UserControl>`) are XAML files of the same kind, with their own rules. See [Pages and User Controls](Pages-and-User-Controls).
+
 ## Look and theme
 
 A normal window paints its root panel with the theme background, as in the example above. It then follows the Windows light or dark setting.

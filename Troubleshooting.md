@@ -12,13 +12,15 @@
 | No Tools > RADWinUI Preview, no RADWinUI categories in the Tool Palette | Build All the group of your IDE, install its package, then restart RAD Studio. |
 | A build stops at a pre-build event that runs `py -3 ...xamlcodegen.py` | The project was made by 0.9.3-rc.3 or older. See [Updating RADWinUI](Updating-RADWinUI#your-existing-projects). |
 | The build stops with a XAML error, a file and a line | That is a build-time check doing its job: a missing handler, a wrong binding path or an unknown converter. The message says what to fix. See [XAML and Data Binding](XAML-and-Data-Binding#checked-at-build-time). |
+| `<Name> is not a user control of this project`, or `... has no property or event ...` | A `local:` element needs a `.xaml` file with `<UserControl x:Class="TName">` in the project folder, and every attribute must be one of its properties or events. See [Pages and User Controls](Pages-and-User-Controls#use-a-user-control). |
+| An app with a NavigationView crashes when it closes | Fixed in the current version. Update RADWinUI and rebuild the app. |
 
 ## Running apps
 
 | Symptom | Fix |
 | --- | --- |
 | Nothing happens when the app starts from the IDE | Start RAD Studio without administrator rights. WinUI 3 does not run elevated. |
-| The app exits at start with a runtime error, or `EWinAppRuntimeError` | Install the Windows App Runtime 2.5 (x64), or deploy the app self-contained. |
+| The app exits at start with a runtime error, or `EWinAppRuntimeError` | Install the Windows App Runtime 2.6 (x64), or deploy the app self-contained. |
 | `Microsoft.WindowsAppRuntime.Bootstrap.dll was not found in: ...` | Build once (the post-build step copies it next to the exe), or set `RADWINUI_ROOT`. |
 | The window is black or transparent instead of the theme colour | Give the root panel `RequestedTheme="Default"` and `Background="{ThemeResource ApplicationPageBackgroundThemeBrush}"`. |
 | Mica or Acrylic shows a plain colour | Windows turns the blur off while the window is inactive, when Energy saver is on, or when Transparency effects is off in Settings > Personalization > Colors. An app cannot override it. `TWinUIWindow.SystemTransparency` tells you whether it is on. |

@@ -14,6 +14,8 @@ A loaded package cannot be overwritten, so remove the old one before you build t
    powershell -ExecutionPolicy Bypass -File scripts\Get-WindowsAppSDK.ps1
    ```
 
+   RADWinUI now uses Windows App SDK 2.6.5, so apps need the Windows App Runtime 2.6. Add `-InstallRuntime` once to install it on your PC, and tell your users to install it too (see [Deployment](Deployment)).
+
 6. Open the project group of your IDE (`RADWinUI.groupproj` or `RADWinUI32.groupproj`), **Build All**, then **Install** the package.
 
 Read the [Changelog](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/CHANGELOG.md) to see what changed.

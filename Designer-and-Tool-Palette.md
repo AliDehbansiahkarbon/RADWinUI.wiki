@@ -102,6 +102,10 @@ Give bound controls sample values that only the designer and preview show. The a
 
 Lists can show sample rows with `d:ListView.Items`, `d:GridView.Items`, `d:ListBox.Items` or `d:ComboBox.Items`. See `samples\Contacts` and [XAML and Data Binding](XAML-and-Data-Binding#design-time-sample-rows).
 
+## Pages and user controls
+
+Pages and user controls open in Design like windows. A user control of your project shows as a labelled frame there, because the designer runs without your app's code. It is not on the Tool Palette yet: type it in the Code view, as in [Pages and User Controls](Pages-and-User-Controls#use-a-user-control).
+
 ## What the designer does not edit
 
 Templates, styles and animations are not edited visually. Write them in the Code view: the designer keeps them as they are.

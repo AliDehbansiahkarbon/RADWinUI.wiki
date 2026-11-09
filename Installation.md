@@ -7,7 +7,7 @@ RADWinUI ships as source code. RAD Studio builds everything on your machine, so 
 | You need | Why |
 | --- | --- |
 | RAD Studio 13 Florence with Delphi and the Win64 platform | compiles your apps and the IDE package |
-| Windows App Runtime 2.5 (x64) | runs WinUI 3 apps on your PC |
+| Windows App Runtime 2.6 (x64) | runs WinUI 3 apps on your PC |
 | Windows 10 version 1809 or later, Windows 11 recommended | |
 
 You do not need Python, .NET or Visual Studio.
@@ -26,7 +26,7 @@ powershell -ExecutionPolicy Bypass -File scripts\Get-WindowsAppSDK.ps1
 
 It downloads the Windows App SDK packages from nuget.org into `third_party\WindowsAppSDK`. A release ZIP already contains the one file the build needs, so you can skip this step there.
 
-Add `-InstallRuntime` when the Windows App Runtime 2.5 is not installed on your PC yet:
+Add `-InstallRuntime` when the Windows App Runtime 2.6 is not installed on your PC yet:
 
 ```text
 powershell -ExecutionPolicy Bypass -File scripts\Get-WindowsAppSDK.ps1 -InstallRuntime
@@ -72,7 +72,7 @@ Right-click the package (`RADWinUIWizard.bpl` or `RADWinUIWizard32.bpl`) > **Ins
 After the install you have:
 
 - File > New > Other > Delphi Projects > **RADWinUI Application**
-- File > New > Other > Delphi Files > **RADWinUI Window**
+- File > New > Other > Delphi Files > **RADWinUI Window**, **RADWinUI Page** and **RADWinUI User Control**
 - Tools > **RADWinUI Preview** and Tools > **RADWinUI Docked Preview**
 - Nine RADWinUI categories in the Tool Palette when a `.xaml` file is in Design
 

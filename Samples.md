@@ -32,6 +32,32 @@ An app publishing studio in frosted glass over drifting ribbons: eight animated 
 
 A bento-style savings dashboard that follows the Windows theme and accent colour, with a weekly chart, a countdown dial, a calendar and a goals checklist, all bound to a Delphi view model. Start it with `-light` or `-dark` to pick a theme. [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/samples-Haven.md)
 
+### Tab Bars
+
+![Tab Bars, the six animated tab bars](https://github.com/AliDehbansiahkarbon/RADWinUI/raw/master/docs/images/app-tabbars.png)
+
+One window with all six animated tab bars of the Tool Palette, each on a card of its own, with live accent colours, speed and labels, and a tour that taps through them all. [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/samples-TabBars.md)
+
+### Action Buttons
+
+![Action Buttons, the six animated buttons](https://github.com/AliDehbansiahkarbon/RADWinUI/raw/master/docs/images/app-actionbuttons.png)
+
+The six animated buttons of the Tool Palette on one see-through page: hold to confirm, a paper plane, a confetti burst, copy feedback, a shine sweep and slide to confirm, with accent colours and a Play all wave. [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/samples-ActionButtons.md)
+
+### Data Controls
+
+![Data Controls, customers and orders](https://github.com/AliDehbansiahkarbon/RADWinUI/raw/master/docs/images/app-datacontrols.png)
+
+Customers and their orders in a FireDAC data module, shown and edited with the data-aware controls of the Tool Palette: a grid with a navigator, a form for the current customer, the orders as a master/detail grid and every customer as a tile. [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/samples-DataControls.md)
+
+### Quill
+
+A notes app that uses the app services where a real app would: open, save and folder pickers, "Save changes?" and rename dialogs, reminders as Windows notifications you can answer, and one running Quill that Windows starts for `.qnote` files and `quill://` links. See [App Services](App-Services). [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/samples-Quill.md)
+
+### Crew
+
+A team directory in a NavigationView, built from pages: the person handed to the profile page as a parameter, a People page that keeps its search, a profile that asks before it is left with unsaved changes, and a person card user control used three times. See [Pages and User Controls](Pages-and-User-Controls). [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/samples-Crew.md)
+
 ## Small samples
 
 Each one shows one topic:
@@ -43,6 +69,7 @@ Each one shows one topic:
 | ListDemo | a ListView whose items are added from code |
 | Contacts | a `TWinUIBindableList<T>` with an item template, and design-time sample rows that differ from the real data |
 | Profile | a view model with two-way binding and converters |
+| AppServicesDemo | one button for each dialog, picker, notification and activation service, with a log of every result ([More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/samples-AppServicesDemo.md)) |
 
 ## Made with RADWinUI
 

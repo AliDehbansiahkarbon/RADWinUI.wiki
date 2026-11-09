@@ -67,11 +67,15 @@ No. Each designer action is one small edit of the XAML text: one attribute, or o
 
 ### What does my end user need?
 
-For a small app, Microsoft's free Windows App Runtime 2.5 (x64), installed once per PC. For a self-contained app, nothing. See [Deployment](Deployment).
+For a small app, Microsoft's free Windows App Runtime 2.6 (x64), installed once per PC. For a self-contained app, nothing. See [Deployment](Deployment).
 
 ### Is RADWinUI code-signed?
 
 No. Sign your own apps with your certificate.
+
+### Can I ship my app as an MSIX package?
+
+RADWinUI builds apps that run from a folder and does not make MSIX packages. RADWinUI is MIT-licensed source without a signing certificate of its own, so packaging and signing belong to you as the app's author. Notifications, file types and links work without a package, see [App Services](App-Services).
 
 ### What license does RADWinUI use?
 

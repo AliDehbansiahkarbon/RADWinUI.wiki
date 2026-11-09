@@ -98,6 +98,10 @@ The application frees a window after it closes, like `caFree` in the VCL.
 
 Every window shows the program's `MAINICON`, so set your icon in Project > Options > Application as usual.
 
+## Pages, dialogs and notifications
+
+Screens of one window are pages that a frame shows: `ContentFrame.Navigate(TProfilePage, Person)`. See [Pages and User Controls](Pages-and-User-Controls). Message boxes, file pickers, Windows notifications and the files and links Windows opens your app for are in [App Services](App-Services). From another thread, `TWinUIApp.Queue(Proc)` runs code on the UI thread.
+
 ## Lifetime
 
 Wrappers follow VCL ownership:

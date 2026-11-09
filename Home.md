@@ -22,6 +22,8 @@ The controls are Microsoft's own WinUI 3 controls from the Windows App SDK, not 
 | Design a window visually | [Designer and Tool Palette](Designer-and-Tool-Palette) |
 | Write XAML and bind it to Delphi data | [XAML and Data Binding](XAML-and-Data-Binding) |
 | Work with controls, events and windows in Pascal | [Writing Pascal Code](Writing-Pascal-Code) |
+| Build an app from pages, with navigation and controls of my own | [Pages and User Controls](Pages-and-User-Controls) |
+| Show message boxes, file pickers and notifications, open my files and links | [App Services](App-Services) |
 | Ship my app to users | [Deployment](Deployment) |
 | See what RADWinUI can do | [Samples](Samples) |
 | Fix a problem | [Troubleshooting](Troubleshooting) and [FAQ](FAQ) |
@@ -33,7 +35,7 @@ The controls are Microsoft's own WinUI 3 controls from the Windows App SDK, not 
 | RAD Studio / Delphi | 13 Florence |
 | IDE | 64-bit IDE (`bin64\bds.exe`) and classic 32-bit IDE (`bin\bds.exe`) |
 | Application platform | Win64 |
-| Windows App SDK | 2.5.1 |
+| Windows App SDK | 2.6.5 |
 | Windows | 10 version 1809 or later, Windows 11 recommended |
 
 ## Watch the tour

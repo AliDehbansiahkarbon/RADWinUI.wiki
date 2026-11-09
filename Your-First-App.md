@@ -73,6 +73,8 @@ File > New > Other > Delphi Files > **RADWinUI Window**. Give it a unit name, fo
 TAboutWindow.Create.Show;
 ```
 
+An app with several screens in one window uses pages instead: File > New > Other > Delphi Files > **RADWinUI Page**. Controls you use on several screens are made with **RADWinUI User Control**. See [Pages and User Controls](Pages-and-User-Controls).
+
 ## 7. Ship it
 
 When the app is ready, see [Deployment](Deployment).
@@ -81,4 +83,5 @@ When the app is ready, see [Deployment](Deployment).
 
 - [Designer and Tool Palette](Designer-and-Tool-Palette)
 - [Writing Pascal Code](Writing-Pascal-Code)
+- [Pages and User Controls](Pages-and-User-Controls) and [App Services](App-Services)
 - [Samples](Samples) for complete apps to learn from

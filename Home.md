@@ -23,6 +23,7 @@ The controls are Microsoft's own WinUI 3 controls from the Windows App SDK, not 
 | Write XAML and bind it to Delphi data | [XAML and Data Binding](XAML-and-Data-Binding) |
 | Work with controls, events and windows in Pascal | [Writing Pascal Code](Writing-Pascal-Code) |
 | Build an app from pages, with navigation and controls of my own | [Pages and User Controls](Pages-and-User-Controls) |
+| Open more windows, show modal dialogs, design my own title bar | [Windows and Title Bar](Windows-and-Title-Bar) |
 | Show message boxes, file pickers and notifications, open my files and links | [App Services](App-Services) |
 | Ship my app to users | [Deployment](Deployment) |
 | See what RADWinUI can do | [Samples](Samples) |

@@ -94,7 +94,7 @@ A `TWinUIWindow` has, among others:
 | `LoadContent(Xaml)` | builds content from a XAML string at run time |
 | `OnClosed` | runs after the window closes |
 
-The application frees a window after it closes, like `caFree` in the VCL.
+The application frees a window after it closes, like `caFree` in the VCL. Tool windows, modal windows with a result, window placement and title bars of your own are in [Windows and Title Bar](Windows-and-Title-Bar).
 
 Every window shows the program's `MAINICON`, so set your icon in Project > Options > Application as usual.
 

@@ -10,6 +10,7 @@
 - [XAML and Data Binding](XAML-and-Data-Binding)
 - [Writing Pascal Code](Writing-Pascal-Code)
 - [Pages and User Controls](Pages-and-User-Controls)
+- [Windows and Title Bar](Windows-and-Title-Bar)
 - [App Services](App-Services)
 - [Deployment](Deployment)
 - [Samples](Samples)

@@ -58,6 +58,10 @@ A notes app that uses the app services where a real app would: open, save and fo
 
 A team directory in a NavigationView, built from pages: the person handed to the profile page as a parameter, a People page that keeps its search, a profile that asks before it is left with unsaved changes, and a person card user control used three times. See [Pages and User Controls](Pages-and-User-Controls). [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/samples-Crew.md)
 
+### Tempo
+
+A radio player with several windows: WinUI's TitleBar with a search box and a back button, a Queue tool window, a modal Add station window that returns a result, a compact overlay mini player, full screen, and a main window that opens where you left it. See [Windows and Title Bar](Windows-and-Title-Bar). [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/samples-Tempo.md)
+
 ## Small samples
 
 Each one shows one topic:
@@ -79,7 +83,7 @@ Apps that people build with RADWinUI live in the [community folder](https://gith
 
 ![Notch opened at the top of the screen](https://github.com/AliDehbansiahkarbon/RADWinUI/raw/master/community/Notch/screenshots/panel.png)
 
-By Ali Dehbansiahkarbon. A desk companion that hangs from an edge of the screen as a black pill with the time. Rest the pointer on it or press Ctrl+Alt+N, and it opens into a panel of widgets you pick and arrange: your apps, live Claude Code and Codex activity with usage limits, remote desktops, the calendar, links, notes, the music playing on the PC and a focus timer. It can be see-through and turns upright on the left and right edges. [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/community/Notch/README.md)
+By Ali Dehbansiahkarbon. A desk companion that hangs from an edge of the screen as a black pill with the time. Rest the pointer on it or press Ctrl+Alt+N (or a shortcut you pick in its settings), and it opens into a panel of widgets you pick and arrange: your apps, live Claude Code and Codex activity with usage limits, remote desktops, the calendar, links, notes, the music playing on the PC and a focus timer. It can be see-through and turns upright on the left and right edges. [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/community/Notch/README.md)
 
 ## Copying a sample out of the repository
 

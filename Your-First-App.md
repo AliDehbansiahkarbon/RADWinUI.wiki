@@ -73,7 +73,7 @@ File > New > Other > Delphi Files > **RADWinUI Window**. Give it a unit name, fo
 TAboutWindow.Create.Show;
 ```
 
-An app with several screens in one window uses pages instead: File > New > Other > Delphi Files > **RADWinUI Page**. Controls you use on several screens are made with **RADWinUI User Control**. See [Pages and User Controls](Pages-and-User-Controls).
+A window can also be shown modally, with a result, see [Windows and Title Bar](Windows-and-Title-Bar). An app with several screens in one window uses pages instead: File > New > Other > Delphi Files > **RADWinUI Page**. Controls you use on several screens are made with **RADWinUI User Control**. See [Pages and User Controls](Pages-and-User-Controls).
 
 ## 7. Ship it
 

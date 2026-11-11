@@ -52,7 +52,7 @@ Customers and their orders in a FireDAC data module, shown and edited with the d
 
 ### Quill
 
-A notes app that uses the app services where a real app would: open, save and folder pickers, "Save changes?" and rename dialogs, reminders as Windows notifications you can answer, and one running Quill that Windows starts for `.qnote` files and `quill://` links. See [App Services](App-Services). [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/samples-Quill.md)
+A notes app that uses the app services where a real app would: open, save and folder pickers, "Save changes?" and rename dialogs, reminders as Windows notifications you can answer, and one running Quill that Windows starts for `.qnote` files and `quill://` links. It speaks English, German and Persian, right to left. See [App Services](App-Services) and [Localization](Localization). [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/samples-Quill.md)
 
 ### Crew
 

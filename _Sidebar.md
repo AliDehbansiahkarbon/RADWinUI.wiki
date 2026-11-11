@@ -12,6 +12,7 @@
 - [Pages and User Controls](Pages-and-User-Controls)
 - [Windows and Title Bar](Windows-and-Title-Bar)
 - [App Services](App-Services)
+- [Localization](Localization)
 - [Deployment](Deployment)
 - [Samples](Samples)
 

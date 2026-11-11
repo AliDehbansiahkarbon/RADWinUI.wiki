@@ -26,6 +26,7 @@ The controls are Microsoft's own WinUI 3 controls from the Windows App SDK, not 
 | Open more windows, show modal dialogs, design my own title bar | [Windows and Title Bar](Windows-and-Title-Bar) |
 | Show message boxes, file pickers and notifications, open my files and links | [App Services](App-Services) |
 | Ship my app in several languages, right to left included | [Localization](Localization) |
+| Make my app work with screen readers, the keyboard and contrast themes | [Accessibility](Accessibility) |
 | Ship my app to users | [Deployment](Deployment) |
 | See what RADWinUI can do | [Samples](Samples) |
 | Fix a problem | [Troubleshooting](Troubleshooting) and [FAQ](FAQ) |

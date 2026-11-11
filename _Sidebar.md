@@ -13,6 +13,7 @@
 - [Windows and Title Bar](Windows-and-Title-Bar)
 - [App Services](App-Services)
 - [Localization](Localization)
+- [Accessibility](Accessibility)
 - [Deployment](Deployment)
 - [Samples](Samples)
 

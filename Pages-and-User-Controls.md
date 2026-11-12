@@ -96,7 +96,7 @@ begin
 end;
 ```
 
-The `Tag` of each item names its page class. A click shows the page, the settings item shows the settings page, the back button goes back, and the selected item follows every navigation.
+The `Tag` of each item names its page class. A click shows the page, the settings item shows the settings page, the back button goes back, and the selected item follows every navigation. Items inside another item's `MenuItems` work too: their parent opens to show the selected one.
 
 ## Make a user control
 

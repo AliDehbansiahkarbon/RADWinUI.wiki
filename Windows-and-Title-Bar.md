@@ -70,7 +70,7 @@ By default the app ends when its main window closes, and the other windows close
 | `CenterOnOwner` | centre the window on its owner |
 | `SetIcon('app.ico')` | change its icon in the title bar, the taskbar and Alt+Tab |
 
-Most of these also work as `<Window>` attributes in XAML, for example `WindowState="CompactOverlay"` or `WindowStartupLocation="CenterOwner"`.
+Most of these also work as `<Window>` attributes in XAML, for example `WindowState="CompactOverlay"` or `WindowStartupLocation="CenterOwner"`. Select the window in Design and the Object Inspector lists them, with their values in a list and the window's named elements for `TitleBar`.
 
 ## Remember where the window was
 

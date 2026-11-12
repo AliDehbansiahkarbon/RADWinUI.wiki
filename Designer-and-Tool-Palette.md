@@ -16,8 +16,12 @@ The XAML text is always the single source of truth. The designer only edits that
 | Events tab: double-click or `...` | jumps to the handler in the `.pas`, or adds it |
 | Drag from the Tool Palette, or double-click an entry | inserts the control |
 | Drag the selected element | in a Grid or Canvas it moves freely, in a StackPanel it reorders at the blue line |
-| Delete | removes the selected element |
-| Ctrl+C, Ctrl+V | copy and paste |
+| Ctrl+click | adds an element to the selection, or takes it out |
+| Ctrl+drag | a marquee: the elements of that panel it touches join the selection |
+| Ctrl+A | selects every element of the current panel (or of the window's content) |
+| Delete | removes the selected elements |
+| Ctrl+C, Ctrl+X, Ctrl+V | copy, cut and paste, of every selected element |
+| Ctrl+Arrow | moves the selected elements of a Grid or Canvas by 1 pixel (with Shift by 8) |
 | Ctrl+Z, Ctrl+Y or Ctrl+Shift+Z | undo and redo |
 | F9, Ctrl+F9 | Run and Compile the active project, as usual |
 
@@ -85,9 +89,25 @@ Example: set a sidebar's Width to 240 and Align to `alRight`, then set the edito
 
 The Structure view shows the Window and its control tree with the same icons as the Tool Palette. Click a node to select the control, double-click it to open its default event. Delete, undo and redo work while the Structure view has the focus.
 
+## AI in the XAML editor
+
+Set up an AI plugin in RAD Studio's AI options first: Claude, OpenAI, Gemini or Ollama, with your own key or local model. Kai's completion does not cover XAML files and cannot be called by other packages, so RADWinUI uses the IDE's AI engine.
+
+- **Suggestions while typing.** Start an element in the Code view of a `.xaml` file, such as `<Butt`, and pause: the rest of the line shows as dimmed text after the cursor. Press **Tab** to insert it, **Esc** to dismiss it, or keep typing: matching characters keep the rest of the suggestion. Empty lines and finished elements get none; right-click and choose Complete XAML with AI there.
+- **Settings.** Tools > Options > Third Party > **RADWinUI** turns the suggestions on or off and sets their pause (250 ms by default). Changes are saved at once.
+- **Create XAML with AI.** Press **Ctrl+Alt+Space**, or right-click and choose it, and describe the UI in the bar that opens over the IDE, for example "a login form with email, password, remember me and a sign-in button". The XAML goes in at the cursor, indented, as one edit that **Ctrl+Z** takes out. Esc closes the bar, Up recalls earlier prompts, and Enter on an empty bar completes the XAML at the cursor.
+- **Tools > RADWinUI** has Preview, Docked Preview, Create XAML with AI... and Settings..., which opens Options on the RADWinUI page.
+- With lines selected, Ctrl+Alt+Space puts them in the bar: say what to make of them, and the answer replaces them.
+
+The engine knows the Tool Palette's controls, your user controls, the names already in use and RADWinUI's XAML rules. Names in the answers are checked and written as XAML spells them: `<butt` and Tab gives `<Button ...>`, and an answer with an element that does not exist is not shown. The Messages view says why nothing was inserted, for example when you typed on before the answer came.
+
+## Comments in XAML
+
+**Ctrl+/** comments the current line, or each selected line, out with `<!-- -->`, and back in. Lines that already hold `--` are refused, because XAML comments cannot contain it. The key follows your keyboard layout (Ctrl with the key that types "/"), and **Toggle XAML Comment** is also in the code editor's right-click menu.
+
 ## Live preview
 
-**Tools > RADWinUI Preview** renders the XAML of the active window in its own window and follows every edit within about 150 ms, unsaved text included. **Tools > RADWinUI Docked Preview** shows the same preview in a dockable IDE panel. A broken edit keeps the last good view and shows WinUI's error with the line number.
+**Tools > RADWinUI > RADWinUI Preview** renders the XAML of the active window in its own window and follows every edit within about 150 ms, unsaved text included. **Tools > RADWinUI > RADWinUI Docked Preview** shows the same preview in a dockable IDE panel. A broken edit keeps the last good view and shows WinUI's error with the line number.
 
 ## Design-time sample data
 

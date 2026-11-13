@@ -64,7 +64,7 @@ begin
     Exit;
   AArgs.Cancel := True;
   Proceed := AArgs.Proceed;
-  MessageDlg('Save changes?', TMsgDlgType.mtConfirmation, [TMsgDlgBtn.mbYes, TMsgDlgBtn.mbNo, TMsgDlgBtn.mbCancel],
+  MessageDlg('Save changes?', mtConfirmation, mbYesNoCancel,
     procedure(AResult: TModalResult)
     begin
       if AResult = mrYes then

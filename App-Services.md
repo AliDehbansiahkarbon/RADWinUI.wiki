@@ -8,12 +8,13 @@ The [Quill](Samples#quill) sample uses all of them in a notes app, and AppServic
 
 ## Message and input boxes
 
-Add `RADWinUI.Dialogs` to the uses clause.
+New windows and pages already have `RADWinUI.Dialogs` in their uses clause, as VCL forms have `Vcl.Dialogs`. The names are the VCL's.
 
 ```delphi
 ShowMessage('Saved.');
+ShowMessageFmt('%d notes exported', [Count]);
 
-MessageDlg('Delete the file?', TMsgDlgType.mtConfirmation, [TMsgDlgBtn.mbYes, TMsgDlgBtn.mbNo],
+MessageDlg('Delete the file?', mtConfirmation, mbYesNo,
   procedure(AResult: TModalResult)
   begin
     if AResult = mrYes then
@@ -26,8 +27,17 @@ InputQuery('Rename', 'New name:', 'notes.txt',
     if AOk then
       RenameTo(AValue);
   end);
+
+MessageDlg('The file was not found.', mtError, [mbOK]);   // no callback needed
+
+InputBox('Rename', 'New name:', 'notes.txt',
+  procedure(const AValue: string)   // notes.txt again when cancelled
+  begin
+    RenameTo(AValue);
+  end);
 ```
 
+- The dialogs do not block: the code after the call runs at once, the answer arrives in the callback.
 - Up to three buttons. Esc gives the Cancel or No result.
 - When several dialogs are asked for at once, they open one after the other.
 - The dialog belongs to the window in use, and follows its light or dark theme.

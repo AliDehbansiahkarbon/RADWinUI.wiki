@@ -7,6 +7,7 @@
 
 **Building apps**
 - [Designer and Tool Palette](Designer-and-Tool-Palette)
+- [Hot Reload](Hot-Reload)
 - [XAML and Data Binding](XAML-and-Data-Binding)
 - [Writing Pascal Code](Writing-Pascal-Code)
 - [Pages and User Controls](Pages-and-User-Controls)

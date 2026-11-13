@@ -15,7 +15,7 @@ The XAML text is always the single source of truth. The designer only edits that
 | Double-click an element | creates or opens its default event handler (`Click` for buttons, `ColorChanged` for a color picker, the change event for text, selection and value controls) |
 | Events tab: double-click or `...` | jumps to the handler in the `.pas`, or adds it |
 | Drag from the Tool Palette, or double-click an entry | inserts the control |
-| Drag the selected element | in a Grid or Canvas it moves freely, in a StackPanel it reorders at the blue line |
+| Drag the selected element | in a Grid or Canvas it moves freely, in a StackPanel it reorders at the blue line. With several selected, dragging one moves them all |
 | Ctrl+click | adds an element to the selection, or takes it out |
 | Ctrl+drag | a marquee: the elements of that panel it touches join the selection |
 | Ctrl+A | selects every element of the current panel (or of the window's content) |

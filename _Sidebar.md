@@ -11,6 +11,7 @@
 - [Writing Pascal Code](Writing-Pascal-Code)
 - [Pages and User Controls](Pages-and-User-Controls)
 - [Windows and Title Bar](Windows-and-Title-Bar)
+- [WinUI inside VCL Forms](WinUI-inside-VCL-Forms)
 - [App Services](App-Services)
 - [Localization](Localization)
 - [Accessibility](Accessibility)

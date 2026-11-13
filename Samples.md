@@ -62,6 +62,10 @@ A team directory in a NavigationView, built from pages: the person handed to the
 
 A radio player with several windows: WinUI's TitleBar with a search box and a back button, a Queue tool window, a modal Add station window that returns a result, a compact overlay mini player, full screen, and a main window that opens where you left it. See [Windows and Title Bar](Windows-and-Title-Bar). [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/samples-Tempo.md)
 
+### Customers_VCL
+
+A classic VCL screen, list, toolbar and status bar, whose details panel is WinUI in a `TWinUIHost`, bound two-way to the selected customer. It shows how to modernize a VCL application one panel at a time ([WinUI inside VCL Forms](WinUI-inside-VCL-Forms), [More](https://github.com/AliDehbansiahkarbon/RADWinUI/blob/master/docs/samples-Customers_VCL.md)).
+
 ## Small samples
 
 Each one shows one topic:
